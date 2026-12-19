@@ -94,3 +94,21 @@ pages 55–76, Table 6-1: Utility Score Data.
 Completed as part of the Marketing Analytics coursework
 for the Master of Science in Business Analytics program
 at Arizona State University.
+
+## Visualizations
+
+### Customer Preference Importance
+
+Seating location (39.5%) and ticket price (37.6%) were the most influential attributes in customer preferences.
+
+![Customer Preference Importance](visualizations/customer_preferences.png)
+
+### Financial Scenario Comparison
+
+Expanding from three to five ticket packages increased modeled contribution by approximately $416,626 (17.1%), assuming a fixed market size of 10,000 packages.
+
+![Financial Scenario Comparison](visualizations/financial_comparison.png)
+
+## Excel Model
+
+[View or download the Excel model](Sports_Ticket_Pricing_Model.xlsx)
